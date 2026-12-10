@@ -1,7 +1,7 @@
 <h1 align="center">👋 Hi, I'm Aarti Pawar</h1>
 
 <p align="center">
-  ☁️ Aspiring DevOps Engineer | AWS • Docker • Kubernetes • Jenkins
+  ☁️ Aspiring DevOps Engineer | AWS • Docker • Kubernetes • Jenkins • Terraform • Ansible 
 </p>
 
 <p align="center">
