@@ -10,6 +10,8 @@
 
 ---
 
+![Profile Views](https://komarev.com/ghpvc/?username=iamaartipawar&label=Profile%20Views&color=blue&style=flat)
+
 ## 🛠️ DevOps Portfolio
 
 | Focus Area | Technologies | Hands-on Projects |
